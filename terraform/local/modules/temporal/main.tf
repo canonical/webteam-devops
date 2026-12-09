@@ -32,8 +32,8 @@ resource "juju_application" "server" {
 
   charm {
     name      = "temporal-k8s"
-    channel   = "1.23/stable"
-    base      = "ubuntu@24.04"
+    channel   = "1.31/stable"
+    base      = "ubuntu@26.04"
   }
 
   config = {
@@ -47,8 +47,8 @@ resource "juju_application" "web_ui" {
 
   charm {
     name      = "temporal-ui-k8s"
-    channel   = "1.23/stable"
-    base      = "ubuntu@24.04"
+    channel   = "1.31/stable"
+    base      = "ubuntu@26.04"
   }
 }
 
@@ -58,8 +58,8 @@ resource "juju_application" "admin" {
 
   charm {
     name      = "temporal-admin-k8s"
-    channel   = "1.23/stable"
-    base      = "ubuntu@24.04"
+    channel   = "1.31/stable"
+    base      = "ubuntu@26.04"
   }
 }
 
